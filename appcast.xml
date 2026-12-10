@@ -1,9 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>transmid</title>
     <link>https://github.com/barockok/transmid-releases</link>
     <description>transmid Mac app updates</description>
     <language>en</language>
+    <item>
+      <title>transmid 0.1.0-rc.31</title>
+      <pubDate>Thu, 10 Dec 2026 10:19:37 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;ci: check each binary&amp;#x27;s architectures with its own lipo call&lt;/li&gt;&lt;li&gt;docs: Mac app in the README and changelog&lt;/li&gt;&lt;li&gt;macos: Sparkle updater, login item, move to Applications, snapshot mode&lt;/li&gt;&lt;li&gt;macos: engine location order and install location, with tests&lt;/li&gt;&lt;li&gt;packaging: stop the relay launch agent when the cask is uninstalled&lt;/li&gt;&lt;li&gt;macos: Sparkle feed keys, launch agent migration to the bundled engine, popover and onboarding updates&lt;/li&gt;&lt;li&gt;docs: releasing the Mac app&lt;/li&gt;&lt;li&gt;ci: macOS release workflow (sign, notarize, publish)&lt;/li&gt;&lt;li&gt;macos: appcast, README and Homebrew cask tooling&lt;/li&gt;&lt;li&gt;macos: branded DMG artwork and packaging&lt;/li&gt;&lt;li&gt;macos: engine, app and local release scripts&lt;/li&gt;&lt;li&gt;macos: polish after the visual check against the mockups&lt;/li&gt;&lt;li&gt;macos: test the engine client against the fake CLI and a test socket&lt;/li&gt;&lt;li&gt;macos: menu bar popover, onboarding and settings&lt;/li&gt;&lt;li&gt;macos: engine client, launchd service and a fake engine for development&lt;/li&gt;&lt;li&gt;macos: relay app project, core models and unit tests&lt;/li&gt;&lt;li&gt;relay: control socket with status, pause and resume; pause refuses device calls&lt;/li&gt;&lt;li&gt;relay token set: write the relay token file from stdin&lt;/li&gt;&lt;li&gt;doctor: --json output from the same check list&lt;/li&gt;&lt;li&gt;relayconf: JSON form of the effective config; relay config show and apply&lt;/li&gt;&lt;li&gt;docs: relay Mac app design and mockups&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.31"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.31/transmid-0.1.0-rc.31-macos.zip" type="application/octet-stream" sparkle:edSignature="Og6xfM6PoNTUh/lsnNcXlQJhzriE+cAfxTnHJrjquwYQNpR6tgMPiR2jEEppycX6Peyv3lYQYWx4bm0RVYuyCQ==" length="15607910" />
+    </item>
   </channel>
 </rss>
