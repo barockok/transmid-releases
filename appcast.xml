@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.32</title>
+      <pubDate>Thu, 10 Dec 2026 11:16:46 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;macos: restart the relay once after an update brings a newer engine&lt;/li&gt;&lt;li&gt;relay: request Accessibility and Screen Recording from the relay process itself&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.32"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.32/transmid-0.1.0-rc.32-macos.zip" type="application/octet-stream" sparkle:edSignature="VkbYiG9A310m8THRWYgif/ZXLyYS2s2gvdBDsb0IF25pfUphtjiEeIkZAFpiD22VzdWxJ3YRg+OHRqfw2QlrBQ==" length="15636094" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.31</title>
       <pubDate>Thu, 10 Dec 2026 10:19:37 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
