@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.34</title>
+      <pubDate>Fri, 11 Dec 2026 13:48:28 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;docs: rc.34 changelog&lt;/li&gt;&lt;li&gt;ios: the new design, with Home, Approvals, Devices and Activity&lt;/li&gt;&lt;li&gt;ios: models and client calls for approvals and activity&lt;/li&gt;&lt;li&gt;hub: read-only approvals and activity lists for the phone&lt;/li&gt;&lt;li&gt;macos: offer Transmid cloud only in a build that names its address&lt;/li&gt;&lt;li&gt;macos: first run follows the new design, with the choice of hub&lt;/li&gt;&lt;li&gt;macos: the popover follows the new design&lt;/li&gt;&lt;li&gt;macos: the heavier mark, the diamond outlines and the pulse&lt;/li&gt;&lt;li&gt;macos: Transmid cloud&amp;#x27;s address and the choice between it and your own hub&lt;/li&gt;&lt;li&gt;docs: Home, the fonts path and what the pages load&lt;/li&gt;&lt;li&gt;multi: the account page in the new design, Home as the landing page&lt;/li&gt;&lt;li&gt;signin, oauth: the sign-in and consent pages in the new design&lt;/li&gt;&lt;li&gt;hub: Home, the review pages and the action card in the new design&lt;/li&gt;&lt;li&gt;portalui: one stylesheet, the mark and embedded fonts for every page&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.34"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.34/transmid-0.1.0-rc.34-macos.zip" type="application/octet-stream" sparkle:edSignature="1HHeEXHAdGKxg/ipZx7jVBCsZcyp7N+eXO9GNPWsIxssWN5WN5X4JIEKiad0RKVwsPTdLLYsnF8ti/rWQYFpDA==" length="16152370" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.33</title>
       <pubDate>Fri, 11 Dec 2026 13:22:39 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
