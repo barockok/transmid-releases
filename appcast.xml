@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.35</title>
+      <pubDate>Fri, 11 Dec 2026 17:35:23 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;changelog: logo gate is a diamond&lt;/li&gt;&lt;li&gt;ios: diamond gate in the mark, wordmark, app icons and launch lockup&lt;/li&gt;&lt;li&gt;macos: diamond gate in the mark, menu bar icon, app icon, DMG art&lt;/li&gt;&lt;li&gt;site, portal: draw the traced mark and lockup with the diamond gate&lt;/li&gt;&lt;li&gt;brand: gate is a diamond in the logo assets, add one-colour mark&lt;/li&gt;&lt;li&gt;doctor: the Photos check only passes on macOS in the no-permissions test&lt;/li&gt;&lt;li&gt;docs: one transmid entry in Privacy &amp;amp; Security, rc.35 changelog&lt;/li&gt;&lt;li&gt;mac release: build the relay as the helper app transmid-relay.app&lt;/li&gt;&lt;li&gt;mac app: permissions come from the relay, the engine runs from a helper app&lt;/li&gt;&lt;li&gt;relay: report its own permissions in /status, doctor --no-permissions&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.35"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.35/transmid-0.1.0-rc.35-macos.zip" type="application/octet-stream" sparkle:edSignature="/xciRRVkVcsjBLzmxxmG61AfdpsWQ8j/vZ5+TXIKTdlD8WabA0NjlRJfJNjYYspN8DVIAT6QBMmnblXvnwLcAQ==" length="16251149" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.34</title>
       <pubDate>Fri, 11 Dec 2026 13:48:28 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
