@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.36</title>
+      <pubDate>Sat, 12 Dec 2026 01:30:10 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;relay: bind an override to its profile&amp;#x27;s source&lt;/li&gt;&lt;li&gt;changelog: rc.36, agent-added browser profiles&lt;/li&gt;&lt;li&gt;mac app: show and set what agent-added browser profiles may do&lt;/li&gt;&lt;li&gt;hub tests: stop the fake relay before the hub and server close&lt;/li&gt;&lt;li&gt;hub: wait for policy delivery in TestOwnerApprovalsPolicies&lt;/li&gt;&lt;li&gt;docs: permissions for agent-added browser profiles&lt;/li&gt;&lt;li&gt;relay: list and forget agent-added profiles for the owner&lt;/li&gt;&lt;li&gt;relay: owner-set permissions for agent-added browser profiles&lt;/li&gt;&lt;li&gt;ci: Linux-only pull requests unless labelled ci:macos, cancel superseded runs, skip docs-only changes&lt;/li&gt;&lt;li&gt;site: logo rotation reads the inlined logos&lt;/li&gt;&lt;li&gt;site: inline the agent logos so the page is one file&lt;/li&gt;&lt;li&gt;site: the real agent logos from the design&lt;/li&gt;&lt;li&gt;site: port the current landing design (Harness the devices you already own)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.36"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.36/transmid-0.1.0-rc.36-macos.zip" type="application/octet-stream" sparkle:edSignature="pBVvc8WZkeKLV+B59txllL3VfzZ5bGthb3YH1XY0FPAWyXTqGtW708SqJExMHKQ2l8aGVK6b2XvkaiytA0xiBA==" length="16388926" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.35</title>
       <pubDate>Fri, 11 Dec 2026 17:35:23 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
