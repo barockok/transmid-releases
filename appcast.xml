@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.40</title>
+      <pubDate>Sat, 12 Dec 2026 10:57:47 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;hub test: wait for earlier policy syncs before checking a relay without the flag gets none&lt;/li&gt;&lt;li&gt;macos: build-app.sh checks the relay&amp;#x27;s display name against DISPLAY_NAME&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.40"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.40/transmid-0.1.0-rc.40-macos.zip" type="application/octet-stream" sparkle:edSignature="ngTP0Y8FPAvLvqr2u9s1HNDTyInSI+tH9m47I7P0XlpE1qU+PewcgYUoZ9lM6gNfq8L+HGDQkIggvmQlsNUZBQ==" length="16607531" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.38</title>
       <pubDate>Sat, 12 Dec 2026 04:42:20 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
