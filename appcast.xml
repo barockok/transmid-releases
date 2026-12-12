@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.38</title>
+      <pubDate>Sat, 12 Dec 2026 04:42:20 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;macos: offer Transmid cloud (hub.transmid.dev) on first run&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.38"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.38/transmid-0.1.0-rc.38-macos.zip" type="application/octet-stream" sparkle:edSignature="kOLpD83olS7JRX9ng4bkmAEEXrfNLdNV2O8oJ6XMUNfocJmlDfFiDwuGEjPj+CEhxIb8chMLND9k3/e6azCgCQ==" length="16436972" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.37</title>
       <pubDate>Sat, 12 Dec 2026 04:00:03 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
