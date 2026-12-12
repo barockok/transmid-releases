@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.43</title>
+      <pubDate>Sat, 12 Dec 2026 15:57:51 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;ci: macOS minutes only where they matter&lt;/li&gt;&lt;li&gt;Desktop: choose menu items through Accessibility&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.43"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.43/transmid-0.1.0-rc.43-macos.zip" type="application/octet-stream" sparkle:edSignature="MI2LFOnjhnoTywk/7kgBGw0o8a+8JufyuGTR5JUhbUz3pa/9+pqDhXke5fF0f7ClkEVHY8Jy2/HynwuC7rMkBA==" length="16728905" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.42</title>
       <pubDate>Sat, 12 Dec 2026 15:05:51 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;docs: rc.33 changelog&lt;/li&gt;&lt;li&gt;android: cache the screen size for 30 s and drop it on a screenshot of another size; hub: ask find_text for json in propose_action&lt;/li&gt;&lt;li&gt;hub: screen size and claim time left in list_devices, symptom table in the instructions, catalog names in unsupported errors; README&lt;/li&gt;&lt;li&gt;phonetools: text format for screen, find_text and ui, JPEG screenshots with a worked-out factor, bounds checks, type_text keyboard result, unsupported hints&lt;/li&gt;&lt;li&gt;android: launch apps through the resolved launcher activity, trim relay errors, report keyboard and screen size; ios: round box coordinates&lt;/li&gt;&lt;li&gt;docs: hosting the shared hub, start small and how to grow&lt;/li&gt;&lt;li&gt;docs: phone-harness MCP comparison findings&lt;/li&gt;&lt;li&gt;deps: golang.org/x/net v0.64.0 (GO-2026-7051, IDNA CPU use)&lt;/li&gt;&lt;li&gt;multi: a dev server test for looking at the pages in a browser&lt;/li&gt;&lt;li&gt;oauth: let the consent form carry an Origin&lt;/li&gt;&lt;li&gt;docs: shared hub design, README, SECURITY and changelog&lt;/li&gt;&lt;li&gt;macos: sign this Mac in to the hub in the browser&lt;/li&gt;&lt;li&gt;hub: --shared-data serves many owners, with Google and GitHub sign-in&lt;/li&gt;&lt;li&gt;multi: many owners in one hub process, one hub per tenant&lt;/li&gt;&lt;li&gt;signin: sign in with Google or GitHub, an invite list and sessions&lt;/li&gt;&lt;li&gt;oauth: grants per subject, and a relay flow for native clients&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.33"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.33/transmid-0.1.0-rc.33-macos.zip" type="application/octet-stream" sparkle:edSignature="6M0pWuCaW96VSlrYR8Tq6hY9/ScB5cackSmkFD71VEFRcuDPDDhM+wrWteeWCWVjN3cpilkgalZCePGZCGfyAg==" length="15863723" />
-    </item>
-    <item>
-      <title>transmid 0.1.0-rc.32</title>
-      <pubDate>Thu, 10 Dec 2026 11:16:46 GMT</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.32</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;macos: restart the relay once after an update brings a newer engine&lt;/li&gt;&lt;li&gt;relay: request Accessibility and Screen Recording from the relay process itself&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.32"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.32/transmid-0.1.0-rc.32-macos.zip" type="application/octet-stream" sparkle:edSignature="VkbYiG9A310m8THRWYgif/ZXLyYS2s2gvdBDsb0IF25pfUphtjiEeIkZAFpiD22VzdWxJ3YRg+OHRqfw2QlrBQ==" length="15636094" />
     </item>
   </channel>
 </rss>
