@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.41</title>
+      <pubDate>Sat, 12 Dec 2026 12:54:53 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;docs: a proxy in front of three hosts keeps the hub&amp;#x27;s Referrer-Policy&lt;/li&gt;&lt;li&gt;docs: three hosts in the README, SECURITY and the changelog; site names app.transmid.dev&lt;/li&gt;&lt;li&gt;macos: the cloud address is the api host, endpoints come from the hub&lt;/li&gt;&lt;li&gt;hub: app, api and mcp hosts with --app-url, --api-url and --mcp-url&lt;/li&gt;&lt;li&gt;oauth, signin, portalui: mount by host class&lt;/li&gt;&lt;li&gt;hosts: host classes, a router by host and the discovery document&lt;/li&gt;&lt;li&gt;docs: design for app, api and mcp hosts on the hosted hub&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.41"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.41/transmid-0.1.0-rc.41-macos.zip" type="application/octet-stream" sparkle:edSignature="WWz/WAJ9lXakKhKKI+FkCd3qS9bwwyK73v+75eWC8DN680SC3/darZv7OGZQTLOalmd3IF+JIQb+GWBpG2syAw==" length="16676822" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.40</title>
       <pubDate>Sat, 12 Dec 2026 10:57:47 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
