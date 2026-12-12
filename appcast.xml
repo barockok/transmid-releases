@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>transmid 0.1.0-rc.37</title>
+      <pubDate>Sat, 12 Dec 2026 04:00:03 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;phonetools: check the recorded error in a test fake&lt;/li&gt;&lt;li&gt;docs: iPhone session feedback findings; clearer iPhone list_apps message&lt;/li&gt;&lt;li&gt;phone: verify open_app on iPhone from the screen; warn when type_text text is not seen; symptom table rows&lt;/li&gt;&lt;li&gt;phone: add phone_drag with a real press, moves and release; duration_ms on phone_swipe&lt;/li&gt;&lt;li&gt;desktop, ios: ignore transparent and screen-capture overlay windows in occlusion checks&lt;/li&gt;&lt;li&gt;ios: ignore the hover toolbar when classifying the Mirroring window&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.37"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.37/transmid-0.1.0-rc.37-macos.zip" type="application/octet-stream" sparkle:edSignature="4zjpGkeBMarY3Zne2ThFNUXKY4GAHEMVW7Ip+QUFgOss4NfGcqt39h4I5OV8N4OYUyopcbKRX1SCfmAh9TrRBA==" length="16436963" />
+    </item>
+    <item>
       <title>transmid 0.1.0-rc.36</title>
       <pubDate>Sat, 12 Dec 2026 01:30:10 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
