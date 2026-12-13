@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.45</title>
+      <pubDate>Sun, 13 Dec 2026 01:35:41 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Desktop: rest the pointer on menu items, show menus through ancestors&lt;/li&gt;&lt;li&gt;ios: fix App Store pre-submission audit findings&lt;/li&gt;&lt;li&gt;App Store: screenshots and notes for app/api/mcp hosts&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.45"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.45/transmid-0.1.0-rc.45-macos.zip" type="application/octet-stream" sparkle:edSignature="KuOYy5UvVT8tXhAuwYcyKgdbe8vi69kDVhUj63Z3hYYUNaGabq6T/NOzAvU8U9KLhVStnpIwJH76XjXrnQGaAw==" length="16732871" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.44</title>
       <pubDate>Sat, 12 Dec 2026 23:47:31 GMT</pubDate>
       <sparkle:version>16</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;changelog: logo gate is a diamond&lt;/li&gt;&lt;li&gt;ios: diamond gate in the mark, wordmark, app icons and launch lockup&lt;/li&gt;&lt;li&gt;macos: diamond gate in the mark, menu bar icon, app icon, DMG art&lt;/li&gt;&lt;li&gt;site, portal: draw the traced mark and lockup with the diamond gate&lt;/li&gt;&lt;li&gt;brand: gate is a diamond in the logo assets, add one-colour mark&lt;/li&gt;&lt;li&gt;doctor: the Photos check only passes on macOS in the no-permissions test&lt;/li&gt;&lt;li&gt;docs: one transmid entry in Privacy &amp;amp; Security, rc.35 changelog&lt;/li&gt;&lt;li&gt;mac release: build the relay as the helper app transmid-relay.app&lt;/li&gt;&lt;li&gt;mac app: permissions come from the relay, the engine runs from a helper app&lt;/li&gt;&lt;li&gt;relay: report its own permissions in /status, doctor --no-permissions&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.35"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.35/transmid-0.1.0-rc.35-macos.zip" type="application/octet-stream" sparkle:edSignature="/xciRRVkVcsjBLzmxxmG61AfdpsWQ8j/vZ5+TXIKTdlD8WabA0NjlRJfJNjYYspN8DVIAT6QBMmnblXvnwLcAQ==" length="16251149" />
-    </item>
-    <item>
-      <title>transmid 0.1.0-rc.34</title>
-      <pubDate>Fri, 11 Dec 2026 13:48:28 GMT</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.34</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;docs: rc.34 changelog&lt;/li&gt;&lt;li&gt;ios: the new design, with Home, Approvals, Devices and Activity&lt;/li&gt;&lt;li&gt;ios: models and client calls for approvals and activity&lt;/li&gt;&lt;li&gt;hub: read-only approvals and activity lists for the phone&lt;/li&gt;&lt;li&gt;macos: offer Transmid cloud only in a build that names its address&lt;/li&gt;&lt;li&gt;macos: first run follows the new design, with the choice of hub&lt;/li&gt;&lt;li&gt;macos: the popover follows the new design&lt;/li&gt;&lt;li&gt;macos: the heavier mark, the diamond outlines and the pulse&lt;/li&gt;&lt;li&gt;macos: Transmid cloud&amp;#x27;s address and the choice between it and your own hub&lt;/li&gt;&lt;li&gt;docs: Home, the fonts path and what the pages load&lt;/li&gt;&lt;li&gt;multi: the account page in the new design, Home as the landing page&lt;/li&gt;&lt;li&gt;signin, oauth: the sign-in and consent pages in the new design&lt;/li&gt;&lt;li&gt;hub: Home, the review pages and the action card in the new design&lt;/li&gt;&lt;li&gt;portalui: one stylesheet, the mark and embedded fonts for every page&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.34"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.34/transmid-0.1.0-rc.34-macos.zip" type="application/octet-stream" sparkle:edSignature="1HHeEXHAdGKxg/ipZx7jVBCsZcyp7N+eXO9GNPWsIxssWN5WN5X4JIEKiad0RKVwsPTdLLYsnF8ti/rWQYFpDA==" length="16152370" />
     </item>
   </channel>
 </rss>
