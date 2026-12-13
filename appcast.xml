@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.49</title>
+      <pubDate>Sun, 13 Dec 2026 15:01:39 GMT</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Account hint and Linux docs: short lines, no internal env name&lt;/li&gt;&lt;li&gt;Publish Linux binaries publicly, add install.sh and a Linux docs page&lt;/li&gt;&lt;li&gt;Mac app: keep a fresh install safe from the legacy-name cleanup&lt;/li&gt;&lt;li&gt;Mac app: show the brand as Transmid with a capital T&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.49"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.49/Transmid-0.1.0-rc.49-macos.zip" type="application/octet-stream" sparkle:edSignature="6OV2vyLfj+Qr97UThUYIELABNwV6Y9yIZBZzkokC6rVkekkS3DOUtKvzLavbGcOwfqgNdc2Y4ggYL45q+9Y4Bg==" length="15484419" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.48</title>
       <pubDate>Sun, 13 Dec 2026 07:29:18 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;hub test: wait for earlier policy syncs before checking a relay without the flag gets none&lt;/li&gt;&lt;li&gt;macos: build-app.sh checks the relay&amp;#x27;s display name against DISPLAY_NAME&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.40"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.40/transmid-0.1.0-rc.40-macos.zip" type="application/octet-stream" sparkle:edSignature="ngTP0Y8FPAvLvqr2u9s1HNDTyInSI+tH9m47I7P0XlpE1qU+PewcgYUoZ9lM6gNfq8L+HGDQkIggvmQlsNUZBQ==" length="16607531" />
-    </item>
-    <item>
-      <title>transmid 0.1.0-rc.38</title>
-      <pubDate>Sat, 12 Dec 2026 04:42:20 GMT</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.38</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;macos: offer Transmid cloud (hub.transmid.dev) on first run&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.38"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.38/transmid-0.1.0-rc.38-macos.zip" type="application/octet-stream" sparkle:edSignature="kOLpD83olS7JRX9ng4bkmAEEXrfNLdNV2O8oJ6XMUNfocJmlDfFiDwuGEjPj+CEhxIb8chMLND9k3/e6azCgCQ==" length="16436972" />
     </item>
   </channel>
 </rss>
