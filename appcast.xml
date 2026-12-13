@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.48</title>
+      <pubDate>Sun, 13 Dec 2026 07:29:18 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;feat(web): plan page, welcome page and setup checklist&lt;/li&gt;&lt;li&gt;Site: docs pages (quick start, Mac, agents, iPhone, billing)&lt;/li&gt;&lt;li&gt;fix(billing): refuse a checkout while a subscription is live&lt;/li&gt;&lt;li&gt;fix(billing): ignore a webhook older than the stored subscription&lt;/li&gt;&lt;li&gt;feat(billing): charge shared hub owners through Polar&lt;/li&gt;&lt;li&gt;Design: owner&amp;#x27;s answers to the open questions&lt;/li&gt;&lt;li&gt;Design: billing and onboarding on the hosted hub&lt;/li&gt;&lt;li&gt;feat(webapp): one press on Home makes the pairing code&lt;/li&gt;&lt;li&gt;docs: the web app in the README, SECURITY, the changelog and the design&amp;#x27;s step 3 notes&lt;/li&gt;&lt;li&gt;test(e2e): walk the web app in a headless Chrome&lt;/li&gt;&lt;li&gt;feat(hub): the web app takes the pages; consent and sign-in ask /v1&lt;/li&gt;&lt;li&gt;feat(webapp): the web app, embedded in the hub&lt;/li&gt;&lt;li&gt;test(multi): the dev hub can start with an owner&amp;#x27;s machines, approvals, a policy and a phone&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.48"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.48/transmid-0.1.0-rc.48-macos.zip" type="application/octet-stream" sparkle:edSignature="H9/y7hMhRNanpG65cd6Cs6iX0sKEmUd3dKVFzhB3it5HkVeRwJXapyVjne6GgIJWop79RibeaFLkJvQOVPZ3Cg==" length="15481295" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.47</title>
       <pubDate>Sun, 13 Dec 2026 03:57:41 GMT</pubDate>
       <sparkle:version>19</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;macos: offer Transmid cloud (hub.transmid.dev) on first run&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.38"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.38/transmid-0.1.0-rc.38-macos.zip" type="application/octet-stream" sparkle:edSignature="kOLpD83olS7JRX9ng4bkmAEEXrfNLdNV2O8oJ6XMUNfocJmlDfFiDwuGEjPj+CEhxIb8chMLND9k3/e6azCgCQ==" length="16436972" />
-    </item>
-    <item>
-      <title>transmid 0.1.0-rc.37</title>
-      <pubDate>Sat, 12 Dec 2026 04:00:03 GMT</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.37</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;phonetools: check the recorded error in a test fake&lt;/li&gt;&lt;li&gt;docs: iPhone session feedback findings; clearer iPhone list_apps message&lt;/li&gt;&lt;li&gt;phone: verify open_app on iPhone from the screen; warn when type_text text is not seen; symptom table rows&lt;/li&gt;&lt;li&gt;phone: add phone_drag with a real press, moves and release; duration_ms on phone_swipe&lt;/li&gt;&lt;li&gt;desktop, ios: ignore transparent and screen-capture overlay windows in occlusion checks&lt;/li&gt;&lt;li&gt;ios: ignore the hover toolbar when classifying the Mirroring window&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.37"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.37/transmid-0.1.0-rc.37-macos.zip" type="application/octet-stream" sparkle:edSignature="4zjpGkeBMarY3Zne2ThFNUXKY4GAHEMVW7Ip+QUFgOss4NfGcqt39h4I5OV8N4OYUyopcbKRX1SCfmAh9TrRBA==" length="16436963" />
     </item>
   </channel>
 </rss>
