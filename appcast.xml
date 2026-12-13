@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.46</title>
+      <pubDate>Sun, 13 Dec 2026 02:47:53 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;CHANGELOG: menus on djay Pro and Finder, dev relay swap&lt;/li&gt;&lt;li&gt;Desktop: find open menus off the app, retry a right click that opened no menu in the foreground, skip list menus&lt;/li&gt;&lt;li&gt;Desktop: menu item clicks in the foreground, AX frontmost activation, show-menu fallbacks; dev relay swap script&lt;/li&gt;&lt;li&gt;docs: App Store Connect state and the 6.3 inch screenshots&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.46"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.46/transmid-0.1.0-rc.46-macos.zip" type="application/octet-stream" sparkle:edSignature="GURF+TUhtWLIzAwtS9dy/m8iWUGj63m29IuIwxmzd5jmj+XojTWufJ4R1VkgiH7/jZ6wkA9eC50fuQNEcQsnCA==" length="16745693" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.45</title>
       <pubDate>Sun, 13 Dec 2026 01:35:41 GMT</pubDate>
       <sparkle:version>17</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;relay: bind an override to its profile&amp;#x27;s source&lt;/li&gt;&lt;li&gt;changelog: rc.36, agent-added browser profiles&lt;/li&gt;&lt;li&gt;mac app: show and set what agent-added browser profiles may do&lt;/li&gt;&lt;li&gt;hub tests: stop the fake relay before the hub and server close&lt;/li&gt;&lt;li&gt;hub: wait for policy delivery in TestOwnerApprovalsPolicies&lt;/li&gt;&lt;li&gt;docs: permissions for agent-added browser profiles&lt;/li&gt;&lt;li&gt;relay: list and forget agent-added profiles for the owner&lt;/li&gt;&lt;li&gt;relay: owner-set permissions for agent-added browser profiles&lt;/li&gt;&lt;li&gt;ci: Linux-only pull requests unless labelled ci:macos, cancel superseded runs, skip docs-only changes&lt;/li&gt;&lt;li&gt;site: logo rotation reads the inlined logos&lt;/li&gt;&lt;li&gt;site: inline the agent logos so the page is one file&lt;/li&gt;&lt;li&gt;site: the real agent logos from the design&lt;/li&gt;&lt;li&gt;site: port the current landing design (Harness the devices you already own)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.36"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.36/transmid-0.1.0-rc.36-macos.zip" type="application/octet-stream" sparkle:edSignature="pBVvc8WZkeKLV+B59txllL3VfzZ5bGthb3YH1XY0FPAWyXTqGtW708SqJExMHKQ2l8aGVK6b2XvkaiytA0xiBA==" length="16388926" />
-    </item>
-    <item>
-      <title>transmid 0.1.0-rc.35</title>
-      <pubDate>Fri, 11 Dec 2026 17:35:23 GMT</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.35</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;changelog: logo gate is a diamond&lt;/li&gt;&lt;li&gt;ios: diamond gate in the mark, wordmark, app icons and launch lockup&lt;/li&gt;&lt;li&gt;macos: diamond gate in the mark, menu bar icon, app icon, DMG art&lt;/li&gt;&lt;li&gt;site, portal: draw the traced mark and lockup with the diamond gate&lt;/li&gt;&lt;li&gt;brand: gate is a diamond in the logo assets, add one-colour mark&lt;/li&gt;&lt;li&gt;doctor: the Photos check only passes on macOS in the no-permissions test&lt;/li&gt;&lt;li&gt;docs: one transmid entry in Privacy &amp;amp; Security, rc.35 changelog&lt;/li&gt;&lt;li&gt;mac release: build the relay as the helper app transmid-relay.app&lt;/li&gt;&lt;li&gt;mac app: permissions come from the relay, the engine runs from a helper app&lt;/li&gt;&lt;li&gt;relay: report its own permissions in /status, doctor --no-permissions&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.35"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.35/transmid-0.1.0-rc.35-macos.zip" type="application/octet-stream" sparkle:edSignature="/xciRRVkVcsjBLzmxxmG61AfdpsWQ8j/vZ5+TXIKTdlD8WabA0NjlRJfJNjYYspN8DVIAT6QBMmnblXvnwLcAQ==" length="16251149" />
     </item>
   </channel>
 </rss>
