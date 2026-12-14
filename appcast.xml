@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.53</title>
+      <pubDate>Mon, 14 Dec 2026 04:34:00 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.53</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;OAuth: let ChatGPT connect&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.53"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.53/Transmid-0.1.0-rc.53-macos.zip" type="application/octet-stream" sparkle:edSignature="NfEKxOjtrkZi42+iEJwWedkPK9ghylH9parDyon895i54U+9LI/ARlmncDD963JraS+JURT6PY44IuSfYBgqBA==" length="15693390" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.52</title>
       <pubDate>Mon, 14 Dec 2026 02:06:34 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;Desktop: context menus in the background (held right click, AXShowMenu, own menu windows)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.44"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.44/transmid-0.1.0-rc.44-macos.zip" type="application/octet-stream" sparkle:edSignature="2siKGRtpZO/1M+fFGcyU5CXZVrwrFrMcJ0z/P0I1rbguqZrRIQ6mp+fteMDHbhTrs7ClumGwaViy40Ud83b6CQ==" length="16730773" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.43</title>
-      <pubDate>Sat, 12 Dec 2026 15:57:51 GMT</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.43</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;ci: macOS minutes only where they matter&lt;/li&gt;&lt;li&gt;Desktop: choose menu items through Accessibility&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.43"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.43/transmid-0.1.0-rc.43-macos.zip" type="application/octet-stream" sparkle:edSignature="MI2LFOnjhnoTywk/7kgBGw0o8a+8JufyuGTR5JUhbUz3pa/9+pqDhXke5fF0f7ClkEVHY8Jy2/HynwuC7rMkBA==" length="16728905" />
     </item>
   </channel>
 </rss>

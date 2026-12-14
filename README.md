@@ -4,7 +4,7 @@ Downloads and the update feed for the transmid Mac app, the menu bar app that
 sets up and runs the transmid relay on a Mac.
 
 <!-- download:start -->
-[Download Transmid 0.1.0-rc.52 for Mac](https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.52/Transmid-0.1.0-rc.52.dmg)
+[Download Transmid 0.1.0-rc.53 for Mac](https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.53/Transmid-0.1.0-rc.53.dmg)
 <!-- download:end -->
 
 The app updates itself (Sparkle). With Homebrew:
