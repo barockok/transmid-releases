@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.52</title>
+      <pubDate>Mon, 14 Dec 2026 02:06:34 GMT</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.52</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;docs: the release signs with rcodesign in CI&lt;/li&gt;&lt;li&gt;macos release: rewrite the dmgbuild image before rcodesign signs it&lt;/li&gt;&lt;li&gt;wip: diagnostics for the DMG assessment&lt;/li&gt;&lt;li&gt;macos release: staple an rcodesign-signed DMG with rcodesign&lt;/li&gt;&lt;li&gt;macos release: do not name the pins RCODESIGN_*, rcodesign reads those as settings&lt;/li&gt;&lt;li&gt;macos release: sign with rcodesign from the .p12, no keychain&lt;/li&gt;&lt;li&gt;macos-release: remove signing debug&lt;/li&gt;&lt;li&gt;macos-release: signing debug 3 (temporary)&lt;/li&gt;&lt;li&gt;macos-release: signing debug 2 (temporary)&lt;/li&gt;&lt;li&gt;macos-release: signing debug (temporary)&lt;/li&gt;&lt;li&gt;Mac release: sign by the identity hash from the workflow&amp;#x27;s keychain&lt;/li&gt;&lt;li&gt;macos-release: signing debug (temporary)&lt;/li&gt;&lt;li&gt;macos-release: add Apple Root CA to the signing keychain for the self-hosted runner&lt;/li&gt;&lt;li&gt;mac-runner-setup: SessionCreate, so codesign has a security session&lt;/li&gt;&lt;li&gt;macos-release: find the identity without -v; codesign and the signature check verify it&lt;/li&gt;&lt;li&gt;macos-release: more debug (temporary)&lt;/li&gt;&lt;li&gt;macos-release: debug output when no identity is found (temporary)&lt;/li&gt;&lt;li&gt;macos-release: add Apple&amp;#x27;s Developer ID G2 intermediate to the signing keychain&lt;/li&gt;&lt;li&gt;mac-runner-setup: extract the runner as root, then give it to ghrunner&lt;/li&gt;&lt;li&gt;CI: Mac release on a self-hosted runner on the owner&amp;#x27;s Mac&lt;/li&gt;&lt;li&gt;Web app: new design with sidebar, Devices and Machines pages, Rules, full-page setup&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.52"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.52/Transmid-0.1.0-rc.52-macos.zip" type="application/octet-stream" sparkle:edSignature="5Jhj3OEWQrGuDSTRqJvbD9LvL19Fxdq/RqWs02K19kpkEdO24iSn/zeNLBBTAZA4YFe5IyzgCCCRb9zFBbreAg==" length="15693162" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.51</title>
       <pubDate>Mon, 14 Dec 2026 01:01:58 GMT</pubDate>
       <sparkle:version>26</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;ci: macOS minutes only where they matter&lt;/li&gt;&lt;li&gt;Desktop: choose menu items through Accessibility&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.43"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.43/transmid-0.1.0-rc.43-macos.zip" type="application/octet-stream" sparkle:edSignature="MI2LFOnjhnoTywk/7kgBGw0o8a+8JufyuGTR5JUhbUz3pa/9+pqDhXke5fF0f7ClkEVHY8Jy2/HynwuC7rMkBA==" length="16728905" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.42</title>
-      <pubDate>Sat, 12 Dec 2026 15:05:51 GMT</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.42</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;test(hub): a second policy revoke may find the record already gone&lt;/li&gt;&lt;li&gt;docs: the owner API in the README, SECURITY, the changelog and the design&amp;#x27;s step 2 notes&lt;/li&gt;&lt;li&gt;feat(multi): the shared hub serves /v1 and leaves the account routes to the owner&amp;#x27;s hub&lt;/li&gt;&lt;li&gt;feat(hub): one owner API under /v1, behind one capability table&lt;/li&gt;&lt;li&gt;feat(hosts): the discovery document lists the owner API versions a hub serves&lt;/li&gt;&lt;li&gt;Merge main into feat/app-store-prep; App Store notes name app.transmid.dev as the hosted hub&lt;/li&gt;&lt;li&gt;Point the App Store branch at mcp.transmid.dev&lt;/li&gt;&lt;li&gt;ios: a pairing link from the Camera app asks for the phone&amp;#x27;s name too&lt;/li&gt;&lt;li&gt;ios: after a scan, ask only for the phone&amp;#x27;s name&lt;/li&gt;&lt;li&gt;ios: a scan fills in the link, then asks the phone&amp;#x27;s name before pairing&lt;/li&gt;&lt;li&gt;ios: paste sheet buttons read Paste and Pair, with clipboard and link icons&lt;/li&gt;&lt;li&gt;ios: pairing has one button (Scan QR code, with a camera icon); demo and paste are quiet links&lt;/li&gt;&lt;li&gt;ios: pairing fits one screen; the pasted link moves to a sheet&lt;/li&gt;&lt;li&gt;ios: do not hide the pairing screen during the logo&amp;#x27;s arrival&lt;/li&gt;&lt;li&gt;ios: the pairing screen&amp;#x27;s logo arrives like Home&amp;#x27;s after the launch slide&lt;/li&gt;&lt;li&gt;Pairing screen follows the Home layout; launch slide erases the word under the mark with a soft edge&lt;/li&gt;&lt;li&gt;docs: say how to see the new iPhone screens&lt;/li&gt;&lt;li&gt;docs: App Store submission checklist and metadata draft&lt;/li&gt;&lt;li&gt;ios: a demo from the pairing screen, and links to the policy and support&lt;/li&gt;&lt;li&gt;ios: keep hub answers out of the URL cache&lt;/li&gt;&lt;li&gt;ios: privacy manifests, export compliance key and production push for Release&lt;/li&gt;&lt;li&gt;site: privacy policy, terms of use and support pages&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.42"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.42/transmid-0.1.0-rc.42-macos.zip" type="application/octet-stream" sparkle:edSignature="6KirGlFiGo/I++uYdFsZE1klfmKZAkOao4PcGL88SoAvsB9xIMzorFXRry9wVHDumKuK2UFX3rNMCdPZGAfQAg==" length="16723821" />
     </item>
   </channel>
 </rss>
