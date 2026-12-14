@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.51</title>
+      <pubDate>Mon, 14 Dec 2026 01:01:58 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.51</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Sign in with email and a code on the shared hub&lt;/li&gt;&lt;li&gt;CI: run Linux jobs on the self-hosted sumopod runner&lt;/li&gt;&lt;li&gt;Design: email sign-in with a code, and a review account&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.51"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.51/Transmid-0.1.0-rc.51-macos.zip" type="application/octet-stream" sparkle:edSignature="URDqukZJtvhO8ErvfpiKLwqlELpgyN6l82u/Ha5YPPQQ+5IgIJrMHJdV8a5QgmNRCehYOxd9BVCU0H+TmT6mDA==" length="15518013" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.50</title>
       <pubDate>Sun, 13 Dec 2026 16:53:47 GMT</pubDate>
       <sparkle:version>22</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;test(hub): a second policy revoke may find the record already gone&lt;/li&gt;&lt;li&gt;docs: the owner API in the README, SECURITY, the changelog and the design&amp;#x27;s step 2 notes&lt;/li&gt;&lt;li&gt;feat(multi): the shared hub serves /v1 and leaves the account routes to the owner&amp;#x27;s hub&lt;/li&gt;&lt;li&gt;feat(hub): one owner API under /v1, behind one capability table&lt;/li&gt;&lt;li&gt;feat(hosts): the discovery document lists the owner API versions a hub serves&lt;/li&gt;&lt;li&gt;Merge main into feat/app-store-prep; App Store notes name app.transmid.dev as the hosted hub&lt;/li&gt;&lt;li&gt;Point the App Store branch at mcp.transmid.dev&lt;/li&gt;&lt;li&gt;ios: a pairing link from the Camera app asks for the phone&amp;#x27;s name too&lt;/li&gt;&lt;li&gt;ios: after a scan, ask only for the phone&amp;#x27;s name&lt;/li&gt;&lt;li&gt;ios: a scan fills in the link, then asks the phone&amp;#x27;s name before pairing&lt;/li&gt;&lt;li&gt;ios: paste sheet buttons read Paste and Pair, with clipboard and link icons&lt;/li&gt;&lt;li&gt;ios: pairing has one button (Scan QR code, with a camera icon); demo and paste are quiet links&lt;/li&gt;&lt;li&gt;ios: pairing fits one screen; the pasted link moves to a sheet&lt;/li&gt;&lt;li&gt;ios: do not hide the pairing screen during the logo&amp;#x27;s arrival&lt;/li&gt;&lt;li&gt;ios: the pairing screen&amp;#x27;s logo arrives like Home&amp;#x27;s after the launch slide&lt;/li&gt;&lt;li&gt;Pairing screen follows the Home layout; launch slide erases the word under the mark with a soft edge&lt;/li&gt;&lt;li&gt;docs: say how to see the new iPhone screens&lt;/li&gt;&lt;li&gt;docs: App Store submission checklist and metadata draft&lt;/li&gt;&lt;li&gt;ios: a demo from the pairing screen, and links to the policy and support&lt;/li&gt;&lt;li&gt;ios: keep hub answers out of the URL cache&lt;/li&gt;&lt;li&gt;ios: privacy manifests, export compliance key and production push for Release&lt;/li&gt;&lt;li&gt;site: privacy policy, terms of use and support pages&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.42"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.42/transmid-0.1.0-rc.42-macos.zip" type="application/octet-stream" sparkle:edSignature="6KirGlFiGo/I++uYdFsZE1klfmKZAkOao4PcGL88SoAvsB9xIMzorFXRry9wVHDumKuK2UFX3rNMCdPZGAfQAg==" length="16723821" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.41</title>
-      <pubDate>Sat, 12 Dec 2026 12:54:53 GMT</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.41</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;docs: a proxy in front of three hosts keeps the hub&amp;#x27;s Referrer-Policy&lt;/li&gt;&lt;li&gt;docs: three hosts in the README, SECURITY and the changelog; site names app.transmid.dev&lt;/li&gt;&lt;li&gt;macos: the cloud address is the api host, endpoints come from the hub&lt;/li&gt;&lt;li&gt;hub: app, api and mcp hosts with --app-url, --api-url and --mcp-url&lt;/li&gt;&lt;li&gt;oauth, signin, portalui: mount by host class&lt;/li&gt;&lt;li&gt;hosts: host classes, a router by host and the discovery document&lt;/li&gt;&lt;li&gt;docs: design for app, api and mcp hosts on the hosted hub&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.41"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.41/transmid-0.1.0-rc.41-macos.zip" type="application/octet-stream" sparkle:edSignature="WWz/WAJ9lXakKhKKI+FkCd3qS9bwwyK73v+75eWC8DN680SC3/darZv7OGZQTLOalmd3IF+JIQb+GWBpG2syAw==" length="16676822" />
     </item>
   </channel>
 </rss>
