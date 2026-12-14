@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.56</title>
+      <pubDate>Mon, 14 Dec 2026 13:10:24 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Make catalog the default tool mode of transmid hub&lt;/li&gt;&lt;li&gt;Hub: put each tool&amp;#x27;s title in annotations.title too (the Claude directory portal reads it there)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.56"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.56/Transmid-0.1.0-rc.56-macos.zip" type="application/octet-stream" sparkle:edSignature="yus7q1vonheRvX+rHAkv30s12sfXczFq/XGj3YohC/NDYyeEVdUb2698J+/DbTqVe8G5XoRr/OY6xk/u/uIZCw==" length="15696818" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.55</title>
       <pubDate>Mon, 14 Dec 2026 09:29:23 GMT</pubDate>
       <sparkle:version>44</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;Lint: nilerr, unused param and values in desktop tests&lt;/li&gt;&lt;li&gt;Desktop: desktop_adjust turns round when a slider steps the other way&lt;/li&gt;&lt;li&gt;Desktop: modifier flags for background clicks, selected text, hidden copies, window raise, desktop_adjust, tool descriptions&lt;/li&gt;&lt;li&gt;Desktop: add desktop_window to move, resize and tile windows&lt;/li&gt;&lt;li&gt;Desktop: say why a background button press fell back to the mouse&lt;/li&gt;&lt;li&gt;Desktop: screenshot main window, apps filter, post retry, menu dedupe, scroll modifiers, slider drag foreground retry&lt;/li&gt;&lt;li&gt;Desktop: press buttons through accessibility on background clicks by ref&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.47"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.47/transmid-0.1.0-rc.47-macos.zip" type="application/octet-stream" sparkle:edSignature="4Nx/85MM4Px5FgzyJIsysUMTDvhLrqZjuEo7wPmjnmUqIq9AeamHa8VGdXDWpTzRbXndygi1QYpEEN67tDMdAA==" length="16826560" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.46</title>
-      <pubDate>Sun, 13 Dec 2026 02:47:53 GMT</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.46</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;CHANGELOG: menus on djay Pro and Finder, dev relay swap&lt;/li&gt;&lt;li&gt;Desktop: find open menus off the app, retry a right click that opened no menu in the foreground, skip list menus&lt;/li&gt;&lt;li&gt;Desktop: menu item clicks in the foreground, AX frontmost activation, show-menu fallbacks; dev relay swap script&lt;/li&gt;&lt;li&gt;docs: App Store Connect state and the 6.3 inch screenshots&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.46"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.46/transmid-0.1.0-rc.46-macos.zip" type="application/octet-stream" sparkle:edSignature="GURF+TUhtWLIzAwtS9dy/m8iWUGj63m29IuIwxmzd5jmj+XojTWufJ4R1VkgiH7/jZ6wkA9eC50fuQNEcQsnCA==" length="16745693" />
     </item>
   </channel>
 </rss>
