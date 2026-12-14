@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.1.0-rc.55</title>
+      <pubDate>Mon, 14 Dec 2026 09:29:23 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-rc.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;test: drop an unused assignment&lt;/li&gt;&lt;li&gt;OAuth: ChatGPT acts as its own agent&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.55"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.55/Transmid-0.1.0-rc.55-macos.zip" type="application/octet-stream" sparkle:edSignature="CopwiaW2gWy1NbhDZlgKGRGEHuAqYDQ2O+e38jItkXaAeEoqm5nB01RPzMAmT0pa+3FvUomD42mAkVV3TIUZDQ==" length="15697066" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.54</title>
       <pubDate>Mon, 14 Dec 2026 05:22:10 GMT</pubDate>
       <sparkle:version>43</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;CHANGELOG: menus on djay Pro and Finder, dev relay swap&lt;/li&gt;&lt;li&gt;Desktop: find open menus off the app, retry a right click that opened no menu in the foreground, skip list menus&lt;/li&gt;&lt;li&gt;Desktop: menu item clicks in the foreground, AX frontmost activation, show-menu fallbacks; dev relay swap script&lt;/li&gt;&lt;li&gt;docs: App Store Connect state and the 6.3 inch screenshots&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.46"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.46/transmid-0.1.0-rc.46-macos.zip" type="application/octet-stream" sparkle:edSignature="GURF+TUhtWLIzAwtS9dy/m8iWUGj63m29IuIwxmzd5jmj+XojTWufJ4R1VkgiH7/jZ6wkA9eC50fuQNEcQsnCA==" length="16745693" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.45</title>
-      <pubDate>Sun, 13 Dec 2026 01:35:41 GMT</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.45</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;Desktop: rest the pointer on menu items, show menus through ancestors&lt;/li&gt;&lt;li&gt;ios: fix App Store pre-submission audit findings&lt;/li&gt;&lt;li&gt;App Store: screenshots and notes for app/api/mcp hosts&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.45"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.45/transmid-0.1.0-rc.45-macos.zip" type="application/octet-stream" sparkle:edSignature="KuOYy5UvVT8tXhAuwYcyKgdbe8vi69kDVhUj63Z3hYYUNaGabq6T/NOzAvU8U9KLhVStnpIwJH76XjXrnQGaAw==" length="16732871" />
     </item>
   </channel>
 </rss>
