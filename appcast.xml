@@ -6,6 +6,15 @@
     <description>transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.1</title>
+      <pubDate>Tue, 15 Dec 2026 01:32:03 GMT</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;New phone engine for iPhone (through iPhone Mirroring) and Android, with new tool names. Agents find them with device_tools.&lt;/li&gt;&lt;li&gt;Opening an app never opens something else: a name that is not an installed app answers not found.&lt;/li&gt;&lt;li&gt;Going Home from an app no longer leaves the search open.&lt;/li&gt;&lt;li&gt;Typing on the iPhone uses key events, so text arrives exactly.&lt;/li&gt;&lt;li&gt;Android scrolling moves the distance asked.&lt;/li&gt;&lt;li&gt;The Mac app checks for updates in the new release repository from now on.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.1"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.1/Transmid-0.2.1-macos.zip" type="application/octet-stream" sparkle:edSignature="PZ2VDon/d/JgOvI+BTMl+w9tI00WB2W/3LpD9PajrZ+qzjWNeFwbeek/rxqcxhoanbyOAvLo0iJDqWl5N62FBg==" length="14050639" />
+    </item>
+    <item>
       <title>Transmid 0.1.0-rc.56</title>
       <pubDate>Mon, 14 Dec 2026 13:10:24 GMT</pubDate>
       <sparkle:version>45</sparkle:version>
@@ -85,15 +94,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description>&lt;ul&gt;&lt;li&gt;feat(web): plan page, welcome page and setup checklist&lt;/li&gt;&lt;li&gt;Site: docs pages (quick start, Mac, agents, iPhone, billing)&lt;/li&gt;&lt;li&gt;fix(billing): refuse a checkout while a subscription is live&lt;/li&gt;&lt;li&gt;fix(billing): ignore a webhook older than the stored subscription&lt;/li&gt;&lt;li&gt;feat(billing): charge shared hub owners through Polar&lt;/li&gt;&lt;li&gt;Design: owner&amp;#x27;s answers to the open questions&lt;/li&gt;&lt;li&gt;Design: billing and onboarding on the hosted hub&lt;/li&gt;&lt;li&gt;feat(webapp): one press on Home makes the pairing code&lt;/li&gt;&lt;li&gt;docs: the web app in the README, SECURITY, the changelog and the design&amp;#x27;s step 3 notes&lt;/li&gt;&lt;li&gt;test(e2e): walk the web app in a headless Chrome&lt;/li&gt;&lt;li&gt;feat(hub): the web app takes the pages; consent and sign-in ask /v1&lt;/li&gt;&lt;li&gt;feat(webapp): the web app, embedded in the hub&lt;/li&gt;&lt;li&gt;test(multi): the dev hub can start with an owner&amp;#x27;s machines, approvals, a policy and a phone&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.48"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.48/transmid-0.1.0-rc.48-macos.zip" type="application/octet-stream" sparkle:edSignature="H9/y7hMhRNanpG65cd6Cs6iX0sKEmUd3dKVFzhB3it5HkVeRwJXapyVjne6GgIJWop79RibeaFLkJvQOVPZ3Cg==" length="15481295" />
-    </item>
-    <item>
-      <title>Transmid 0.1.0-rc.47</title>
-      <pubDate>Sun, 13 Dec 2026 03:57:41 GMT</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-rc.47</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;Lint: nilerr, unused param and values in desktop tests&lt;/li&gt;&lt;li&gt;Desktop: desktop_adjust turns round when a slider steps the other way&lt;/li&gt;&lt;li&gt;Desktop: modifier flags for background clicks, selected text, hidden copies, window raise, desktop_adjust, tool descriptions&lt;/li&gt;&lt;li&gt;Desktop: add desktop_window to move, resize and tile windows&lt;/li&gt;&lt;li&gt;Desktop: say why a background button press fell back to the mouse&lt;/li&gt;&lt;li&gt;Desktop: screenshot main window, apps filter, post retry, menu dedupe, scroll modifiers, slider drag foreground retry&lt;/li&gt;&lt;li&gt;Desktop: press buttons through accessibility on background clicks by ref&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/barockok/transmid-releases/releases/tag/v0.1.0-rc.47"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/barockok/transmid-releases/releases/download/v0.1.0-rc.47/transmid-0.1.0-rc.47-macos.zip" type="application/octet-stream" sparkle:edSignature="4Nx/85MM4Px5FgzyJIsysUMTDvhLrqZjuEo7wPmjnmUqIq9AeamHa8VGdXDWpTzRbXndygi1QYpEEN67tDMdAA==" length="16826560" />
     </item>
   </channel>
 </rss>
